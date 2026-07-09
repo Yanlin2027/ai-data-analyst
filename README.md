@@ -27,7 +27,7 @@
 ### 1. 自然语言查询接口 (Agent核心)
 
 ```python
-analyst = AI_Data_Analyst('ecommerce_data.csv')
+分析师 = AI_Data_Analyst('电商数据.csv')
 
 # 自然语言查询，自动识别意图
 analyst.query("用户分布")           # → 用户分布分析
@@ -70,7 +70,7 @@ analyst.query("可视化")           # → 生成图表
 1. **用户城市分布** - 柱状图
 2. **品类销售额分布** - 柱状图
 3. **用户年龄分布** - 直方图
-4. **VIP vs 非VIP消费对比** - 对比柱状图
+4. **VIP与非VIP消费对比**- 对比柱状图
 
 ### 6. 完整报告生成
 
@@ -100,7 +100,7 @@ python ai_data_analyst.py
 from ai_data_analyst import AI_Data_Analyst
 
 # 初始化助手
-analyst = AI_Data_Analyst('ecommerce_data.csv')
+分析师 = AI_Data_Analyst('电商数据.csv')
 
 # 自然语言查询
 print(analyst.query("用户分布"))
@@ -192,3 +192,12 @@ ai-data-analyst/
 > ⭐ 如果这个项目对你有帮助，欢迎Star！
 > 
 > 🔗 更多项目：[github.com/yanlin-data](https://github.com/yanlin-data)
+## 🌐 Web 界面
+
+使用 Streamlit 开发的交互式 Web 界面，支持自然语言查询、实时可视化、数据预览。
+
+### 快速开始
+
+```bash
+pip install streamlit plotly
+streamlit run app.py
