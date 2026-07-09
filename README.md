@@ -1,4 +1,4 @@
-# AI数据分析助手 (AI Data Analyst Assistant)
+#AI数据分析助手（AI Data Analyst Assistant）
 
 > 一个基于Python的AI数据分析智能体，支持自然语言查询、数据分析、可视化、报告生成。
 > 
